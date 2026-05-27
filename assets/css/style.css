@@ -1,0 +1,665 @@
+:root {
+    --main-purple: #491E4B;
+    --light-bg: #f3eee6;
+    --topbar-bg: #4a2d4b;
+    --primary-font: 'Inter';
+    --secondary-font: 'Architects Daughter' !important;
+    --secondary-color: #EEE9DC;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'inter';
+    color: #111;
+    overflow-x: hidden;
+}
+
+.topbar {
+    background-image: url('../images/topbar/Bg.png');
+    background-size: 130% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.topbar-content {
+    font-size: 16px;
+    letter-spacing: 1px;
+    z-index: 2;
+    margin: 0 auto;
+    padding: 8px 0;
+}
+
+
+.topbar .badge {
+    font-size: 12px;
+    letter-spacing: 0px;
+}
+
+.fs-7 {
+    font-size: 14px;
+}
+
+/* header css  */
+
+.nav-genders a {
+    text-decoration: none !important;
+    color: #999999 !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.nav-genders a:hover {
+    color: #000000 !important;
+}
+
+.nav-genders a.active {
+    color: #000000 !important;
+}
+
+.nav-actions a i {
+    color: #000000;
+}
+
+.bg-purple-dark {
+    background-color: var(--main-purple) !important;
+}
+
+.fs-8 {
+    font-size: 9px !important;
+    padding: 3px 5px !important;
+}
+
+.cart-icon-bg {
+    background-color: #f0edf0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+}
+
+.fs-7 {
+    font-size: 13px !important;
+}
+
+.main-menu a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0 10px;
+    transition: all 0.2 ease;
+    position: relative;
+}
+
+.main-menu a:hover {
+    color: var(--main-purple);
+}
+
+.settings-menu {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #000000;
+    position: relative;
+}
+
+.main-menu a:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 12px;
+    background-color: #e0e0e0;
+}
+
+/* hero section */
+.hero-section {
+    background: var(--light-bg);
+    min-height: 500px;
+    overflow: visible !important;
+    padding: 70px 0;
+}
+
+.hero-main-content {
+    position: relative;
+    z-index: 5;
+}
+
+.hero-title {
+    font-family: var(--primary-font), sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #111;
+    letter-spacing: 1px;
+}
+
+.hero-script {
+    font-family: var(--secondary-font);
+    font-weight: 400;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.hero-script::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background: #111;
+}
+
+.discount-badge {
+    background: var(--main-purple);
+    font-size: 16px;
+    padding: 8px 14px;
+    margin-left: 10px;
+}
+
+.shirt-card {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.hero-brands {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.product-card {
+    position: relative;
+    width: 190px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.product-card img {
+    width: 100%;
+    display: block;
+}
+
+.overlay-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(73, 30, 75, 0.9);
+    color: #fff;
+    padding: 12px;
+    z-index: 2;
+}
+
+.btn-shop {
+    border: none;
+    background: var(--main-purple);
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 40px;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.btn-shop:hover {
+    opacity: 0.9;
+}
+
+/* PRODUCT CARDS */
+
+.product-card {
+    position: absolute;
+    width: 190px;
+    background: #fff;
+    overflow: hidden;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-info {
+    background: rgba(71, 17, 86, 0.95);
+    color: #fff;
+    padding: 12px;
+}
+
+.card-info small {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.card-info h5 {
+    font-size: 18px;
+    margin: 4px 0;
+    font-weight: 600;
+}
+
+.card-info span {
+    font-size: 15px;
+}
+
+/* LEFT SIDE */
+
+.bag-card {
+    top: -40px;
+    left: 10px;
+}
+
+.shirt-card {
+    top: 80px;
+    left: 110px;
+}
+
+/* RIGHT SIDE */
+
+.green-card {
+    top: -40px;
+    right: 120px;
+}
+
+.glasses-card {
+    top: 70px;
+    right: 10px;
+}
+
+.btn-shop {
+    background-color: var(--main-purple);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 35px 12px 25px;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.btn-shop-transparent {
+    background-color: #fcf4fc !important;
+    color: var(--main-purple) !important;
+}
+
+.btn-shop:hover {
+    background-color: #27122a;
+    color: #ffffff;
+}
+
+/* brands section */
+.brands-section {
+    background-color: #ffffff;
+    position: relative;
+    z-index: 10;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+}
+
+.brand-logo img {
+    max-height: 30px;
+    width: auto;
+    object-fit: contain;
+    opacity: 0.85;
+    transition: opacity 0.3s ease;
+}
+
+.brand-logo img:hover {
+    opacity: 1;
+}
+
+.brand-more-count {
+    color: var(--main-purple);
+}
+
+/* quote section  */
+
+.quote-detail p {
+    color: var(--main-purple);
+    font-family: var(--secondary-font);
+    font-size: 36px;
+}
+
+.quote-detail span {
+    font-weight: 900;
+    font-size: 106px;
+}
+
+.quote-img-gallary {
+    position: relative;
+    display: inline-block;
+}
+
+.quote-img {
+    position: relative;
+}
+
+.quote-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.quote-img-back {
+    width: 70%;
+    z-index: 1;
+    left: 5%;
+}
+
+.quote-img-front {
+    width: 65%;
+    z-index: 2;
+    position: absolute;
+    top: 40px;
+    left: -20px;
+}
+
+.quote-signature {
+    margin-top: 80px !important;
+    border-top: 2px solid var(--main-purple) !important;
+}
+
+.quote-signature h6,
+.quote-signature p {
+    font-family: var(--primary-font);
+    font-size: 24px;
+    color: var(--main-purple);
+}
+
+.footer-top {
+    padding: 30px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* left image */
+.footer-img {
+    height: 90%
+}
+
+.footer-img img {
+    width: 90%;
+    height: 120%;
+    /* object-fit: cover; */
+}
+
+/* discount button */
+.offer-btn {
+    border: 1px solid #d8d8d8;
+    background: transparent;
+    padding: 8px 18px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* heading */
+.subscribe-title {
+    font-size: 36px;
+    line-height: 48px;
+    font-weight: 500;
+    color: #11152d;
+    margin-bottom: 45px;
+}
+
+.subscribe-form {
+    border-bottom: 1px solid #9c9c9c;
+    padding-bottom: 12px;
+}
+
+.subscribe-form input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.subscribe-form input::placeholder {
+    color: #a5a5a5;
+}
+
+.subscribe-btn {
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+.footer-list h6,
+.footer-medias h6 {
+    color: #9c9c9c !important;
+    margin-bottom: 10px;
+}
+
+.footer-list ul a,
+.footer-medias i {
+    text-decoration: none;
+    color: #000000;
+}
+
+.footer-medias a i {
+    padding-right: 10px;
+}
+
+/* product section  */
+.product-content h6 {
+    font-size: 18px;
+}
+
+.product-content h3 {
+    letter-spacing: 0.5px;
+    font-size: 18px !important;
+}
+
+.color-swatches .swatch {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    border-radius: 3px;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+}
+
+.bg-dark-navy {
+    background-color: #081120 !important;
+}
+
+.bg-light-grey {
+    background-color: #e5e5e5 !important;
+}
+
+.bg-dark-black {
+    background-color: #000000 !important;
+}
+
+.bg-light-yellow {
+    background-color: #d4ba54 !important;
+}
+
+.bg-light-pink {
+    background-color: #8e3636 !important;
+}
+
+.bg-light-olive {
+    background-color: darkolivegreen !important;
+}
+
+.bg-dark-cadet {
+    background-color: cadetblue !important;
+}
+
+.bg-light-purp {
+    background-color: #491E4B !important;
+}
+
+.bg-light-brown {
+    background-color: #8e3636 !important;
+}
+
+.bg-light-coffee {
+    background-color: #111111 !important;
+}
+
+.bg-light-saddlebrown {
+    background-color: saddlebrown !important;
+}
+
+.bg-light-ligthgreen {
+    background-color: rgb(122, 192, 122) !important;
+}
+
+.bg-dark-blue {
+    background-color: rgb(63, 100, 102) !important;
+}
+
+.bg-light-babypink {
+    background-color: rgb(203, 154, 162);
+}
+
+.bg-light-purple {
+    background-color: rgb(155, 115, 162);
+}
+
+.cta-banner-box {
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+}
+
+/* lookbook section  */
+.collage-container {
+    position: relative;
+    height: 350px;
+    width: 100%;
+}
+
+.img-box {
+    position: absolute;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.img-main {
+    width: 190px;
+    height: 290px;
+    left: 15px;
+    top: -10px;
+    z-index: 1;
+}
+
+.img-center {
+    width: 165px;
+    height: 240px;
+    left: 190px;
+    top: 50px;
+    z-index: 2;
+}
+
+.img-top-small {
+    width: 95px;
+    height: 110px;
+    left: 320px;
+    top: 0px;
+    z-index: 1;
+}
+
+.img-bottom-front {
+    width: 175px;
+    height: 170px;
+    left: 70px;
+    bottom: -70px;
+    z-index: 3;
+}
+
+.bg-beige {
+    background-color: var(--secondary-color);
+}
+
+.lookbook-content {
+    align-items: end !important;
+}
+
+.lookbook-section .bg-beige {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+}
+
+
+.lookbook-section .discount-badge {
+    font-size: 14px;
+    padding: 5px 12px;
+    background-color: var(--main-purple) !important;
+    display: inline-block;
+}
+
+/* sport section  */
+.sporty-aesthetics-section {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 110px;
+    padding-bottom: 140px;
+}
+
+.sporty-bg-box {
+    padding: 70px 40px 70px 40px;
+    background-color: var(--secondary-color) !important;
+    border-radius: 4px;
+    height: 600px;
+    overflow: hidden;
+}
+
+.sporty-bg-box .row {
+    min-height: 380px;
+}
+
+.product-overlap-grid {
+    position: relative;
+    z-index: 10;
+    margin-top: -170px !important;
+}
+
+.sporty-main-img-container img {
+    width: 600px !important;
+}
+
+/*sport section  */
+.square-img-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.square-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

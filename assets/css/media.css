@@ -1,0 +1,401 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+@media (min-width: 1025px) {
+
+    .lookbook-section {
+        padding-top: 80px !important;
+        padding-bottom: 120px !important;
+    }
+
+    .lookbook-section .row {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .collage-container {
+        height: 380px !important;
+        margin: 0 auto !important;
+        position: relative !important;
+    }
+
+    .img-bottom-front {
+        bottom: -30px !important;
+        height: 180px !important;
+    }
+
+    .lookbook-content {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: flex-start !important;
+        padding-left: 50px !important;
+        height: 100% !important;
+        margin-top: 20px !important;
+    }
+
+    .sporty-aesthetics-section .row {
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .sporty-bg-box {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        height: 100% !important;
+        min-height: 520px !important;
+    }
+
+    .sporty-main-img-container img {
+        width: 100% !important;
+        max-width: 500px !important;
+        object-fit: cover !important;
+        margin: 0 auto !important;
+    }
+}
+@media (max-width: 1024px) {
+
+    .upper-nav .row {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+    .upper-nav .row>.col-lg-4 {
+        width: auto !important;
+        flex: 0 0 auto !important;
+    }
+
+    .nav-genders {
+        gap: 12px !important;
+    }
+
+    .nav-genders a {
+        font-size: 13px !important;
+        letter-spacing: 0.5px;
+    }
+
+    .upper-nav img {
+        max-width: 110px !important;
+        height: auto !important;
+    }
+
+    .lower-nav .row {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        flex-wrap: nowrap !important;
+    }
+
+    .lower-nav .row>.col-lg-2 {
+        width: 18% !important;
+        flex: 0 0 18% !important;
+        max-width: 18% !important;
+    }
+
+    .lower-nav .row>.col-lg-7 {
+        width: 60% !important;
+        flex: 0 0 60% !important;
+        max-width: 60% !important;
+        padding: 0 10px !important;
+    }
+
+    .lower-nav .row>.col-lg-3 {
+        width: 22% !important;
+        flex: 0 0 22% !important;
+        max-width: 22% !important;
+    }
+
+    /* Main Menu Scroll Fix */
+    .main-menu {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        gap: 15px !important;
+        overflow-x: auto !important;
+        scrollbar-width: none !important;
+        padding-bottom: 5px !important;
+    }
+
+    .main-menu::-webkit-scrollbar {
+        display: none !important;
+    }
+
+    .main-menu a {
+        margin: 0 !important;
+        font-size: 12px !important;
+        font-weight: 600 !important;
+        white-space: nowrap !important;
+        letter-spacing: 0.5px !important;
+        display: inline-block !important;
+    }
+
+    .main-menu a:not(:last-child)::after {
+        right: -8px !important;
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+    }
+
+    .search-box {
+        width: 100% !important;
+    }
+
+    .search-box input {
+        font-size: 12px !important;
+        padding: 6px 10px !important;
+    }
+
+    .settings-menu {
+        font-size: 12px !important;
+        gap: 12px !important;
+        justify-content: flex-end !important;
+        white-space: nowrap !important;
+    }
+
+    .lookbook-section .row,
+    .sporty-aesthetics-section .row {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        row-gap: 40px !important;
+    }
+
+    .lookbook-section .col-lg-4,
+    .lookbook-section .col-lg-8,
+    .sporty-aesthetics-section .col-lg-5,
+    .sporty-aesthetics-section .col-lg-7 {
+        width: 100% !important;
+        max-width: 600px !important;
+        text-align: center !important;
+    }
+
+    .lookbook-content {
+        align-items: center !important;
+        text-align: center !important;
+        padding-left: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .collage-container {
+        margin: 0 auto !important;
+    }
+
+    .sporty-bg-box {
+        text-align: center !important;
+        align-items: center !important;
+        padding: 40px 20px !important;
+    }
+
+    .sporty-main-img-container img {
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+    }
+}
+
+@media (max-width:991px) {
+    .topbar-content {
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .nav-genders {
+        gap: 10px !important;
+    }
+
+    .nav-genders a {
+        font-size: 11px;
+    }
+
+    .hero-section {
+        padding: 50px 20px;
+        min-height: auto;
+    }
+
+    .hero-title {
+        font-size: 34px;
+    }
+
+    .hero-brands {
+        font-size: 14px;
+    }
+
+    .products-section .col-3,
+    .quote-section .col-6,
+    .lookbook-section .col-4,
+    .lookbook-section .col-8,
+    .sport-section .col-5,
+    .footer-lower .col-5,
+    .footer-lower .col-6 {
+        width: 100%;
+    }
+
+    .products-section .row {
+        row-gap: 30px;
+    }
+
+    .brands-wrapper {
+        justify-content: center !important;
+    }
+
+    /* quote */
+    .quote-img-gallary {
+        min-height: 420px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+
+    .quote-img-front {
+        width: 55%;
+        left: 20px;
+    }
+
+    .quote-img-back {
+        width: 60%;
+        left: 70px;
+    }
+
+    .quote-detail {
+        text-align: center;
+    }
+
+    .quote-detail p {
+        font-size: 24px;
+        line-height: 1.5;
+    }
+
+    .quote-signature {
+        justify-content: center !important;
+        gap: 20px;
+    }
+
+    /* lookbook */
+    .lookbook-section {
+        overflow: hidden;
+    }
+
+    .lookbook-section .row {
+        row-gap: 60px;
+    }
+
+    .collage-container {
+        width: 100%;
+        max-width: 330px;
+        height: 330px;
+        margin: 0 auto;
+    }
+
+    .lookbook-content {
+        text-align: center !important;
+        padding-left: 0 !important;
+        padding-bottom: 0 !important;
+        align-items: center !important;
+    }
+
+    .lookbook-content .hero-title,
+    .lookbook-content .hero-brands {
+        text-align: center !important;
+    }
+
+    .sporty-bg-box {
+        height: auto;
+        padding: 50px 25px;
+    }
+
+    .product-overlap-grid {
+        margin-top: 0 !important;
+    }
+
+    .sporty-main-img-container img {
+        width: 100% !important;
+    }
+
+    .footer-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-title {
+        font-size: 28px;
+        line-height: 38px;
+    }
+}
+
+@media (max-width:767px) {
+    .topbar-content {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .upper-nav {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+    }
+
+    .upper-nav .col-4 {
+        width: auto;
+    }
+
+    .upper-nav .row {
+        justify-content: space-between;
+        flex-wrap: nowrap;
+    }
+
+    .nav-genders {
+        flex-wrap: wrap;
+        gap: 6px !important;
+    }
+
+    .nav-genders a {
+        font-size: 9px;
+    }
+
+    .cart-icon-bg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .hero-section {
+        padding: 40px 15px;
+    }
+
+    .hero-title {
+        font-size: 26px;
+        line-height: 1.4;
+    }
+
+    .discount-badge {
+        font-size: 11px;
+        padding: 5px 9px;
+    }
+
+    .hero-brands {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .btn-shop {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .brand-logo img {
+        max-height: 22px;
+    }
+
+    .product-content h6 {
+        font-size: 14px;
+    }
+
+    .product-content h3 {
+        font-size: 15px !important;
+    }
+}
