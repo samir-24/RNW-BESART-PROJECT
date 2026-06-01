@@ -1,1546 +1,1332 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <title>BESART - E-commerce</title>
 
-    <link rel="icon" type="image/png" href="./assets/images/favicon/favvicon.png">
-    <!-- online bootstrap attach -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- online icons attachment  -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
-    />
+  <title>BESART - E-commerce</title>
 
-    <link rel="stylesheet" href="./assets/css/stylesheet.css" />
+  <link rel="icon" type="image/png" href="./assets/images/favicon/favvicon.png">
+  <!-- online bootstrap attach -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" />
 
-    <!-- custom css  -->
-    <link rel="stylesheet" href="./assets/css/style.css" />
+  <!-- online icons attachment  -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
 
-    <!-- custom media query  -->
-    <link rel="stylesheet" href="./assets/css/media.css" />
-  </head>
-  <body>
-    <div
-      class="topbar d-flex align-items-center justify-content-end text-center"
-    >
-      <div class="topbar-content">
-        <span class="text-uppercase fw-light tracking-wide text-white me-2"
-          >Premium Sale</span
-        >
-        <span
-          class="badge bg-white text-dark rounded-pill fs-7 fw-bold px-3 py-2 me-2"
-          >- 50%</span
-        >
+  <link rel="stylesheet" href="./assets/css/stylesheet.css" />
 
-        <span class="text-uppercase fw-light tracking-wide text-white me-2"
-          >VIEW MORE <i class="bi bi-arrow-right"></i
-        ></span>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- custom css  -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+  <!-- custom media query  -->
+  <link rel="stylesheet" href="./assets/css/media.css" />
+</head>
+
+<body>
+  <div class="topbar d-flex align-items-center justify-content-end text-center">
+    <div class="topbar-content">
+      <span class="text-uppercase fw-light tracking-wide text-white me-2">Premium Sale</span>
+      <span class="badge bg-white text-dark rounded-pill fs-6 fw-bold px-3 py-2 me-2 fst-italic">- 50%</span>
+
+      <span class="text-uppercase fw-light tracking-wide text-white me-2">VIEW MORE <i
+          class="bi bi-arrow-right"></i></span>
+    </div>
+  </div>
+
+  <header class="main-header border-bottom sticky-top bg-white">
+    <div class="upper-nav container-fluid px-3 px-md-5 py-3">
+      <div class="row align-items-center">
+        <div class="col-4 nav-genders d-flex align-items-center gap-3">
+          <a href="#" class="active">WOMAN</a>
+          <a href="#">MAN</a>
+          <a href="#">KIDS</a>
+        </div>
+
+        <div class="col-4 text-center">
+          <img src="./assets/images/logo/besart.png" alt="BESART LOGO" />
+        </div>
+
+        <div class="col-4 text-end nav-actions d-flex justify-content-end align-items-center gap-3">
+          <a href="#" class="position-relative cart-icon-bg p-1">
+            <i class="bi bi-heart"></i>
+            <span
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-purple-dark text-white fs-8">8</span>
+          </a>
+          <a href="#" class="p-1 cart-icon-bg"><i class="bi bi-person"></i></a>
+          <a href="#" class="position-relative cart-icon-bg p-2 ms-1">
+            <i class="bi bi-bag"></i>
+            <span
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-purple-dark text-white fs-8">3</span>
+          </a>
+
+          <span class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </span>
+        </div>
       </div>
     </div>
 
-    <header class="main-header border-bottom sticky-top bg-white">
-      <div class="upper-nav container-fluid px-3 px-md-5 py-3">
-        <div class="row align-items-center">
-          <div class="col-4 nav-genders d-flex align-items-center gap-3">
-            <a href="#" class="active">WOMAN</a>
-            <a href="#">MAN</a>
-            <a href="#">KIDS</a>
-          </div>
-
-          <div class="col-4 text-center">
-            <img src="./assets/images/logo/besart.png" alt="BESART LOGO" />
-          </div>
-
-          <div
-            class="col-4 text-end nav-actions d-flex justify-content-end align-items-center gap-3"
-          >
-            <a href="#" class="position-relative cart-icon-bg p-1">
-              <i class="bi bi-heart"></i>
-              <span
-                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-purple-dark text-white fs-8"
-                >8</span
-              >
-            </a>
-            <a href="#" class="p-1 cart-icon-bg"
-              ><i class="bi bi-person"></i
-            ></a>
-            <a href="#" class="position-relative cart-icon-bg p-2 ms-1">
-              <i class="bi bi-bag"></i>
-              <span
-                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-purple-dark text-white fs-8"
-                >3</span
-              >
-            </a>
-
-            <button
-              class="btn d-lg-none p-1 ms-2"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#mobileMenu"
-            >
-              <i class="bi bi-list fs-3"></i>
-            </button>
+    <div class="lower-nav container-fluid px-3 px-md-5 pb-3 d-none d-lg-block">
+      <div class="row align-items-center">
+        <div class="col-2">
+          <div class="search-box position-relative">
+            <i class="bi bi-search position-absolute top-50 start-0 translate-middle-y text-muted"></i>
+            <input type="text" class="form-control border-0 ps-4 shadow-none fs-7" placeholder="Search" />
           </div>
         </div>
-      </div>
 
-      <div
-        class="lower-nav container-fluid px-3 px-md-5 pb-3 d-none d-lg-block"
-      >
-        <div class="row align-items-center">
-          <div class="col-2">
-            <div class="search-box position-relative">
-              <i
-                class="bi bi-search position-absolute top-50 start-0 translate-middle-y text-muted"
-              ></i>
-              <input
-                type="text"
-                class="form-control border-0 ps-4 shadow-none fs-7"
-                placeholder="Search"
-              />
-            </div>
-          </div>
+        <div class="col-7 text-end main-menu d-flex justify-content-end align-items-end">
+          <a href="#" class="text-uppercase">News & Sales</a>
+          <a href="#" class="text-uppercase">Clothing</a>
+          <a href="#" class="text-uppercase">Shoes</a>
+          <a href="#" class="text-uppercase">Accessories</a>
+          <a href="#" class="text-uppercase">Bags</a>
+          <a href="#" class="text-uppercase">Jewelry</a>
+          <a href="#" class="text-uppercase">Brands</a>
+          <a href="#" class="text-uppercase">All Women's</a>
+        </div>
 
-          <div
-            class="col-7 text-end main-menu d-flex justify-content-end align-items-end"
-          >
-            <a href="#" class="text-uppercase">News & Sales</a>
-            <a href="#" class="text-uppercase">Clothing</a>
-            <a href="#" class="text-uppercase">Shoes</a>
-            <a href="#" class="text-uppercase">Accessories</a>
-            <a href="#" class="text-uppercase">Bags</a>
-            <a href="#" class="text-uppercase">Jewelry</a>
-            <a href="#" class="text-uppercase">Brands</a>
-            <a href="#" class="text-uppercase">All Women's</a>
-          </div>
-
-          <div
-            class="col-3 text-end settings-menu d-flex justify-content-end align-items-center gap-3"
-          >
-            <div>USD <i class="bi bi-chevron-down"></i></div>
-            <div>INFO <i class="bi bi-chevron-down"></i></div>
-          </div>
+        <div class="col-3 text-end settings-menu d-flex justify-content-end align-items-center gap-3">
+          <div>USD <i class="bi bi-chevron-down"></i></div>
+          <div>INFO <i class="bi bi-chevron-down"></i></div>
         </div>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <!-- hero section  -->
-
-      <section
-        class="hero-section position-relative d-flex align-items-center overflow-hidden"
-      >
-        <div class="container position-relative">
-          <div
-            class="row align-items-center justify-content-center text-center"
-          >
-            <div class="col-lg-3 d-none d-lg-block position-relative">
-              <div
-                class="product-card bag-card"
-                style="top: -70px; left: 10px; position: absolute; z-index: 2"
-              >
-                <img
-                  src="./assets/images/hero/hero1.png"
-                  alt=""
-                  class="img-fluid"
-                />
-                <div class="card-info">
-                  <small>Handbag</small>
-                  <h5>LIVIANA CONTI</h5>
-                  <span>399$</span>
-                </div>
+  <main>
+    <!-- hero section  -->
+    <section class="hero-section position-relative d-flex align-items-center overflow-hidden">
+      <div class="container position-relative">
+        <div class="row align-items-center justify-content-center text-center">
+          <div class="col-lg-3 d-none d-lg-block position-relative">
+            <div class="product-card bag-card" style="top: -70px; left: 10px; position: absolute; z-index: 2">
+              <img src="./assets/images/hero/hero1.png" alt="" class="img-fluid" />
+              <div class="card-info">
+                <small>Handbag</small>
+                <h5>LIVIANA CONTI</h5>
+                <span>399$</span>
               </div>
+            </div>
 
-              <div
-                class="product-card shirt-card border-0 bg-transparent shadow-none"
-                style="top: 80px; left: 110px; position: absolute; z-index: 3"
-              >
-                <div class="position-relative">
-                  <img
-                    src="./assets/images/hero/hero-2.png"
-                    alt=""
-                    class="img-fluid"
-                    style="z-index: 3"
-                  />
+            <div class="product-card shirt-card border-0 bg-transparent shadow-none"
+              style="top: 80px; left: 110px; position: absolute; z-index: 3">
+              <div class="position-relative">
+                <img src="./assets/images/hero/hero-2.png" alt="" class="img-fluid" style="z-index: 3" />
 
-                  <div
-                    class="position-absolute bottom-0 start-0 w-100 text-start p-3 text-white"
-                    style="
+                <div class="position-absolute bottom-0 start-0 w-100 text-start p-3 text-white" style="
                       background: linear-gradient(
                         transparent,
                         rgba(0, 0, 0, 0.7)
                       );
                       z-index: 4;
-                    "
-                  >
-                    <p class="mb-0 fs-7 opacity-75">Cotton shirt</p>
-                    <h5
-                      class="fw-bold mb-2"
-                      style="font-size: 16px; letter-spacing: 0.5px"
-                    >
-                      POLO RALPH LAUREN
-                    </h5>
+                    ">
+                  <p class="mb-0 fs-7 opacity-75">Cotton shirt</p>
+                  <h5 class="fw-bold mb-2" style="font-size: 16px; letter-spacing: 0.5px">
+                    POLO RALPH LAUREN
+                  </h5>
 
-                    <div
-                      class="d-flex align-items-center gap-2 mb-2"
-                      style="font-size: 12px"
-                    >
-                      <span
-                        class="d-inline-block rounded border border-white"
-                        style="
+                  <div class="d-flex align-items-center gap-2 mb-2" style="font-size: 12px">
+                    <span class="d-inline-block rounded border border-white" style="
                           width: 12px;
                           height: 12px;
                           background-color: #081120;
-                        "
-                      ></span>
-                      <span
-                        class="d-inline-block rounded bg-white"
-                        style="width: 12px; height: 12px"
-                      ></span>
-                      <span class="ms-1 opacity-75">| XS S M</span>
-                    </div>
+                        "></span>
+                    <span class="d-inline-block rounded bg-white" style="width: 12px; height: 12px"></span>
+                    <span class="ms-1 opacity-75">| XS S M</span>
+                  </div>
 
-                    <div>
-                      <span
-                        class="text-decoration-line-through me-2 opacity-50"
-                        style="font-size: 13px"
-                        >149$</span
-                      >
-                      <span class="fw-bold" style="font-size: 16px">99$</span>
-                    </div>
+                  <div>
+                    <span class="text-decoration-line-through me-2 opacity-50" style="font-size: 13px">149$</span>
+                    <span class="fw-bold" style="font-size: 16px">99$</span>
                   </div>
                 </div>
               </div>
             </div>
+          </div>
 
-            <div class="col-lg-6">
-              <div class="hero-main-content">
-                <h1 class="hero-title text-uppercase">
-                  Summer Women's <br />
-                  <span class="hero-script">Brand Jeans</span>
-                  <span class="badge discount-badge text-white rounded-pill"
-                    >-35%</span
-                  >
-                </h1>
-                <p class="hero-brands text-muted mt-3">
-                  Pull&Bear, H&M, Zara, Bershka, New Yorker,<br />
-                  Reserved, Colin's, Asos
-                </p>
-                <button class="btn-shop">
-                  Shop now <i class="bi bi-arrow-right ms-2"></i>
-                </button>
+          <div class="col-lg-6">
+            <div class="hero-main-content">
+              <h1 class="hero-title text-uppercase">
+                Summer Women's <br />
+                <span class="hero-script">Brand Jeans</span>
+                <span class="badge discount-badge text-white rounded-pill">-35%</span>
+              </h1>
+              <p class="hero-brands text-muted mt-3">
+                Pull&Bear, H&M, Zara, Bershka, New Yorker,<br />
+                Reserved, Colin's, Asos
+              </p>
+              <button class="btn-shop">
+                Shop now <i class="bi bi-arrow-right ms-2"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-3 d-none d-lg-block position-relative">
+            <div class="product-card green-card" style="top: -70px; right: 120px; position: absolute; z-index: 2">
+              <img src="./assets/images/hero/hero-4.png" alt="" class="img-fluid" />
+              <div class="card-info">
+                <small>Cotton shirt</small>
+                <h5>POLO RALPH LAUREN</h5>
               </div>
             </div>
 
-            <div class="col-lg-3 d-none d-lg-block position-relative">
-              <div
-                class="product-card green-card"
-                style="top: -70px; right: 120px; position: absolute; z-index: 2"
-              >
-                <img
-                  src="./assets/images/hero/hero-4.png"
-                  alt=""
-                  class="img-fluid"
-                />
-                <div class="card-info">
-                  <small>Cotton shirt</small>
-                  <h5>POLO RALPH LAUREN</h5>
-                </div>
-              </div>
+            <div class="product-card shirt-card border-0 bg-transparent shadow-none"
+              style="top: 80px; left: 110px; position: absolute; z-index: 3">
+              <div class="position-relative">
+                <img src="./assets/images/hero/hero3.png" alt="" class="img-fluid" style="z-index: 3" />
 
-              <div
-                class="product-card shirt-card border-0 bg-transparent shadow-none"
-                style="top: 80px; left: 110px; position: absolute; z-index: 3"
-              >
-                <div class="position-relative">
-                  <img
-                    src="./assets/images/hero/hero3.png"
-                    alt=""
-                    class="img-fluid"
-                    style="z-index: 3"
-                  />
-
-                  <div
-                    class="position-absolute bottom-0 start-0 w-100 text-start p-3 text-white"
-                    style="
+                <div class="position-absolute bottom-0 start-0 w-100 text-start p-3 text-white" style="
                       background: linear-gradient(
                         transparent,
                         rgba(0, 0, 0, 0.7)
                       );
                       z-index: 4;
-                    "
-                  >
-                    <p class="mb-0 fs-7 opacity-75">Cotton shirt</p>
-                    <h5
-                      class="fw-bold mb-2"
-                      style="font-size: 16px; letter-spacing: 0.5px"
-                    >
-                      POLO RALPH LAUREN
-                    </h5>
+                    ">
+                  <p class="mb-0 fs-7 opacity-75">Cotton shirt</p>
+                  <h5 class="fw-bold mb-2" style="font-size: 16px; letter-spacing: 0.5px">
+                    POLO RALPH LAUREN
+                  </h5>
 
-                    <div
-                      class="d-flex align-items-center gap-2 mb-2"
-                      style="font-size: 12px"
-                    >
-                      <span
-                        class="d-inline-block rounded border border-white"
-                        style="
+                  <div class="d-flex align-items-center gap-2 mb-2" style="font-size: 12px">
+                    <span class="d-inline-block rounded border border-white" style="
                           width: 12px;
                           height: 12px;
                           background-color: #081120;
-                        "
-                      ></span>
-                      <span
-                        class="d-inline-block rounded bg-white"
-                        style="width: 12px; height: 12px"
-                      ></span>
-                      <span class="ms-1 opacity-75">| XS S M</span>
-                    </div>
+                        "></span>
+                    <span class="d-inline-block rounded bg-white" style="width: 12px; height: 12px"></span>
+                    <span class="ms-1 opacity-75">| XS S M</span>
+                  </div>
 
-                    <div>
-                      <span
-                        class="text-decoration-line-through me-2 opacity-50"
-                        style="font-size: 13px"
-                        >149$</span
-                      >
-                      <span class="fw-bold" style="font-size: 16px">99$</span>
-                    </div>
+                  <div>
+                    <span class="text-decoration-line-through me-2 opacity-50" style="font-size: 13px">149$</span>
+                    <span class="fw-bold" style="font-size: 16px">99$</span>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="brands-section py-4 pt-5 mt-5 bg-white mt-5 mb-5">
-        <div class="container">
-          <div
-            class="brands-wrapper d-flex align-items-center justify-content-between flex-wrap gap-3"
-          >
-            <div class="brand-logo">
-              <img src="./assets/images/brands/adidas.png" alt="Adidas" />
-            </div>
-
-            <div class="brand-logo">
-              <img src="./assets/images/brands/asos.png" alt="Asos" />
-            </div>
-
-            <div class="brand-logo">
-              <img src="./assets/images/brands/bershka.png" alt="Bershka" />
-            </div>
-
-            <div class="brand-logo">
-              <img src="./assets/images/brands/levis.png" alt="Levi's" />
-            </div>
-
-            <div class="brand-logo">
-              <img src="./assets/images/brands/nike-4.png" alt="Nike" />
-            </div>
-
-            <div class="brand-logo">
-              <img
-                src="./assets/images/brands/pull-bear.png"
-                alt="Pull & Bear"
-              />
-            </div>
-
-            <div class="brand-logo">
-              <img src="./assets/images/brands/asos.png" alt="Zara" />
-            </div>
-
-            <div class="brand-more-count fw-semibold fs-7">+19</div>
+    <!-- brand section  -->
+    <section class="brands-section py-4 pt-5 mt-5 bg-white mt-5 mb-5">
+      <div class="container">
+        <div class="brands-wrapper d-flex align-items-center justify-content-between flex-wrap gap-3">
+          <div class="brand-logo">
+            <img src="./assets/images/brands/adidas.png" alt="Adidas" />
           </div>
+
+          <div class="brand-logo">
+            <img src="./assets/images/brands/asos.png" alt="Asos" />
+          </div>
+
+          <div class="brand-logo">
+            <img src="./assets/images/brands/bershka.png" alt="Bershka" />
+          </div>
+
+          <div class="brand-logo">
+            <img src="./assets/images/brands/levis.png" alt="Levi's" />
+          </div>
+
+          <div class="brand-logo">
+            <img src="./assets/images/brands/nike-4.png" alt="Nike" />
+          </div>
+
+          <div class="brand-logo">
+            <img src="./assets/images/brands/pull-bear.png" alt="Pull & Bear" />
+          </div>
+
+          <div class="brand-logo">
+            <img src="./assets/images/brands/asos.png" alt="Zara" />
+          </div>
+
+          <div class="brand-more-count fw-semibold fs-7">+19</div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- product-women-section  -->
-      <section class="products-section mt-5 mb-5 pb-5">
-        <div class="container">
-          <div class="row">
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/product1.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Shorts</h6>
-                  <h3 class="text-uppercase mb-0">clavin klein jeans</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-navy"></span>
-                      <span class="swatch bg-light-grey"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
+    <!-- product-women-section  -->
+    <section class="products-section mt-5 mb-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/product1.png" alt="" class="w-100" />
               </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/product2.svg"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Dress</h6>
-                  <h3 class="text-uppercase mb-0">Vero moda</h3>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Shorts</h6>
+                <h3 class="text-uppercase mb-0 fs-3">clavin klein jeans</h3>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-black"></span>
-                      <span class="swatch bg-light-yellow"></span>
-                      <span class="swatch bg-light-pink"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-navy"></span>
+                    <span class="swatch bg-light-grey"></span>
                   </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/product3.svg"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Bra</h6>
-                  <h3 class="text-uppercase mb-0">clavin klein - Bathing</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-cadet"></span>
-                      <span class="swatch bg-light-brown"></span>
-                      <span class="swatch bg-light-coffee"></span>
-                      <span class="swatch bg-light-saddlebrown"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
                   </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div
-                class="d-flex flex-column justify-content-between h-100 custom-banner-container"
-              >
-                <div
-                  class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white"
-                >
-                  <h2
-                    class="fw-normal text-dark mb-4 text-uppercase banner-title"
-                  >
-                    Show All<br />Womens<br />Clothes
-                  </h2>
-                  <a
-                    href="#"
-                    class="text-decoration-none text-dark fw-bold small d-flex align-items-center gap-2"
-                  >
-                    SHOP NOW
-                    <i class="bi bi-arrow-right"></i>
-                  </a>
-                </div>
-
-                <div class="banner-images-row d-flex gap-3">
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/product-4.svg"
-                      alt="Womens Wear 1"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
-                  </div>
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/product-5.svg  "
-                      alt="Womens Wear 2"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/product2.svg" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Dress</h6>
+                <h3 class="text-uppercase mb-0">Vero moda</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-black"></span>
+                    <span class="swatch bg-light-yellow"></span>
+                    <span class="swatch bg-light-pink"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/product3.svg" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Bra</h6>
+                <h3 class="text-uppercase mb-0">clavin klein - Bathing</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-cadet"></span>
+                    <span class="swatch bg-light-brown"></span>
+                    <span class="swatch bg-light-coffee"></span>
+                    <span class="swatch bg-light-saddlebrown"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>All</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="d-flex flex-column justify-content-between h-100 custom-banner-container">
+              <div class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white">
+                <h2 class="fw-medium text-dark mb-4 text-uppercase banner-title fs-2">
+                  Show All<br />Womens<br />Clothes
+                </h2>
+                <a href="#" class="text-decoration-none fs-6 text-dark fw-medium small d-flex align-items-center gap-2">
+                  SHOP NOW
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+
+              <div class="banner-images-row d-flex gap-3">
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/product-4.svg" alt="Womens Wear 1"
+                    class="w-100 img-fluid object-fit-cover" />
+                </div>
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/product-5.svg  " alt="Womens Wear 2"
+                    class="w-100 img-fluid object-fit-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- product-men-section  -->
-      <section class="products-section mt-5 mb-5 pb-5">
-        <div class="container">
-          <div class="row">
-            <div class="col-3">
-              <div
-                class="d-flex flex-column justify-content-between h-100 custom-banner-container"
-              >
-                <div
-                  class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white"
-                >
-                  <h2
-                    class="fw-normal text-dark mb-4 text-uppercase banner-title"
-                  >
-                    Show All<br />Mens<br />Clothes
-                  </h2>
-                  <a
-                    href="#"
-                    class="text-decoration-none text-dark fw-bold small d-flex align-items-center gap-2"
-                  >
-                    SHOP NOW
-                    <i class="bi bi-arrow-right"></i>
-                  </a>
+    <!-- product-men-section  -->
+    <section class="products-section mt-5 mb-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-3">
+            <div class="d-flex flex-column justify-content-between h-100 custom-banner-container">
+              <div class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white">
+                <h2 class="fw-medium text-dark mb-4 text-uppercase banner-title fs-2">
+                  Show All<br />Mens<br />Clothes
+                </h2>
+                <a href="#" class="text-decoration-none fs-6 text-dark fw-medium small d-flex align-items-center gap-2">
+                  SHOP NOW
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+
+              <div class="banner-images-row d-flex gap-3">
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/men1.svg" alt="Womens Wear 1"
+                    class="w-100 img-fluid object-fit-cover" />
                 </div>
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/men2.png" alt="Womens Wear 2"
+                    class="w-100 img-fluid object-fit-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/men3.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Shirts</h6>
+                <h3 class="text-uppercase mb-0">medicine basic</h3>
 
-                <div class="banner-images-row d-flex gap-3">
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/men1.svg"
-                      alt="Womens Wear 1"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-navy"></span>
+                    <span class="swatch bg-light-grey"></span>
                   </div>
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/men2.png"
-                      alt="Womens Wear 2"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/men3.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Shirts</h6>
-                  <h3 class="text-uppercase mb-0">medicine basic</h3>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/men4.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Shorts</h6>
+                <h3 class="text-uppercase mb-0">medicine - summer heat</h3>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-navy"></span>
-                      <span class="swatch bg-light-grey"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-black"></span>
+                    <span class="swatch bg-light-yellow"></span>
+                    <span class="swatch bg-light-pink"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/men4.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Shorts</h6>
-                  <h3 class="text-uppercase mb-0">medicine - summer heat</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-black"></span>
-                      <span class="swatch bg-light-yellow"></span>
-                      <span class="swatch bg-light-pink"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/men5.png" alt="" class="w-100" />
               </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/men5.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Jacket</h6>
-                  <h3 class="text-uppercase mb-0">
-                    Medicine - casual elegance
-                  </h3>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Jacket</h6>
+                <h3 class="text-uppercase mb-0">
+                  Medicine - casual elegance
+                </h3>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-cadet"></span>
-                      <span class="swatch bg-light-brown"></span>
-                      <span class="swatch bg-light-coffee"></span>
-                      <span class="swatch bg-light-saddlebrown"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-cadet"></span>
+                    <span class="swatch bg-light-brown"></span>
+                    <span class="swatch bg-light-coffee"></span>
+                    <span class="swatch bg-light-saddlebrown"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>All</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- quoto section  -->
-      <section class="quote-section mt-5 mb-5 pb-5">
-        <div class="container">
-          <div class="row">
-            <div class="col-6">
-              <div class="quote-img-gallary">
-                <div class="quote-img quote-img-front">
-                  <img src="./assets/images/quoto/1.png" alt="" />
-                </div>
-                <div class="quote-img quote-img-back">
-                  <img src="./assets/images/quoto/2.png" alt="" />
-                </div>
+    <!-- quoto section  -->
+    <section class="quote-section mt-5 mb-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-6">
+            <div class="quote-img-gallary">
+              <div class="quote-img quote-img-front">
+                <img src="./assets/images/quoto/1.png" alt="" />
+              </div>
+              <div class="quote-img quote-img-back">
+                <img src="./assets/images/quoto/2.png" alt="" />
               </div>
             </div>
-            <div class="col-6">
-              <div class="quote-detail d-block text-center">
-                <img
-                  src="./assets/images/brands/Quote.png"
-                  alt=""
-                  class="mb-5"
-                />
-                <p>
-                  I place the notion of creativity at the same level as that of
-                  craftmanship, but both give the way to the human dimension
-                  that is at the heart of my work.
-                </p>
+          </div>
+          <div class="col-6">
+            <div class="quote-detail d-block text-center">
+              <img src="./assets/images/brands/Quote.png" alt="" class="mb-5" />
+              <p>
+                I place the notion of creativity at the same level as that of
+                craftmanship, but both give the way to the human dimension
+                that is at the heart of my work.
+              </p>
 
-                <div
-                  class="quote-signature d-flex justify-content-between align-items-center pt-3 mt-4 border-top"
-                >
-                  <h6 class="mb-0 text-uppercase">Scotty Lauren</h6>
-                  <p class="mb-0 text-uppercase">Product Designer</p>
-                </div>
+              <div class="quote-signature d-flex justify-content-between align-items-center pt-3 mt-4 border-top">
+                <h6 class="mb-0 text-uppercase">Scotty Lauren</h6>
+                <p class="mb-0 text-uppercase">Product Designer</p>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- product-children-section  -->
-      <section class="products-section mt-2">
-        <div class="container">
-          <div class="row">
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/kids1.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Pants</h6>
-                  <h3 class="text-uppercase mb-0">mango kids - steffy</h3>
+    <!-- product-children-section  -->
+    <section class="products-section mt-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/kids1.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Pants</h6>
+                <h3 class="text-uppercase mb-0">mango kids - steffy</h3>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-navy"></span>
-                      <span class="swatch bg-light-grey"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-navy"></span>
+                    <span class="swatch bg-light-grey"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/kids2.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Dress</h6>
-                  <h3 class="text-uppercase mb-0">ovs - children's</h3>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/kids2.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Dress</h6>
+                <h3 class="text-uppercase mb-0">ovs - children's</h3>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-black"></span>
-                      <span class="swatch bg-light-yellow"></span>
-                      <span class="swatch bg-light-pink"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-black"></span>
+                    <span class="swatch bg-light-yellow"></span>
+                    <span class="swatch bg-light-pink"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-3">
-              <div
-                class="d-flex flex-column justify-content-between h-100 custom-banner-container"
-              >
-                <div
-                  class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white"
-                >
-                  <h2
-                    class="fw-normal text-dark mb-4 text-uppercase banner-title"
-                  >
-                    Show All<br />kids<br />Clothes
-                  </h2>
-                  <a
-                    href="#"
-                    class="text-decoration-none text-dark fw-bold small d-flex align-items-center gap-2"
-                  >
-                    SHOP NOW
-                    <i class="bi bi-arrow-right"></i>
-                  </a>
-                </div>
+          </div>
+          <div class="col-3">
+            <div class="d-flex flex-column justify-content-between h-100 custom-banner-container">
+              <div class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white">
+                <h2 class="fw-medium text-dark mb-4 text-uppercase banner-title fs-2">
+                  Show All<br />kids<br />Clothes
+                </h2>
+                <a href="#" class="text-decoration-none fs-6 text-dark fw-medium small d-flex align-items-center gap-2">
+                  SHOP NOW
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
 
-                <div class="banner-images-row d-flex gap-3">
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/kids3.png"
-                      alt="Womens Wear 1"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
-                  </div>
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/kids4.png "
-                      alt="Womens Wear 2"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
-                  </div>
+              <div class="banner-images-row d-flex gap-3">
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/kids3.png" alt="Womens Wear 1"
+                    class="w-100 img-fluid object-fit-cover" />
+                </div>
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/kids4.png " alt="Womens Wear 2"
+                    class="w-100 img-fluid object-fit-cover" />
                 </div>
               </div>
             </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/kids5.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Jacket</h6>
-                  <h3 class="text-uppercase mb-0">Mango kids - francia8</h3>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/kids5.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Jacket</h6>
+                <h3 class="text-uppercase mb-0">Mango kids - francia8</h3>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-cadet"></span>
-                      <span class="swatch bg-light-brown"></span>
-                      <span class="swatch bg-light-coffee"></span>
-                      <span class="swatch bg-light-saddlebrown"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-cadet"></span>
+                    <span class="swatch bg-light-brown"></span>
+                    <span class="swatch bg-light-coffee"></span>
+                    <span class="swatch bg-light-saddlebrown"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>All</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- lookbook section  -->
-      <section class="lookbook-section mt-5 mb-5 pb-5">
-        <div class="container bg-beige rounded-4 py-5 px-4">
-          <div class="row align-items-center g-4">
-            <div class="col-md-12 col-lg-6 d-flex justify-content-center">
-              <div class="collage-container">
-                <div class="img-box img-main">
-                  <img
-                    src="./assets/images/lookbook/img-main.png"
-                    alt="Summer Look"
-                    class="img-fluid"
-                  />
-                </div>
-
-                <div class="img-box img-center shadow-sm">
-                  <img
-                    src="./assets/images/lookbook/img-front.png"
-                    alt="Fashion Dress"
-                    class="img-fluid"
-                  />
-                </div>
-
-                <div class="img-box img-top-small">
-                  <img
-                    src="./assets/images/lookbook/img-top.png"
-                    alt="Girl with Dog"
-                    class="img-fluid"
-                  />
-                </div>
-
-                <div class="img-box img-bottom-front shadow">
-                  <img
-                    src="./assets/images/lookbook/img-center.png"
-                    alt="Floral Print"
-                    class="img-fluid"
-                  />
-                </div>
+    <!-- lookbook section  -->
+    <section class="lookbook-section mt-5 mb-5 pb-5">
+      <div class="container bg-beige py-5 px-4">
+        <div class="row align-items-center g-4">
+          <div class="col-md-12 col-lg-6 d-flex justify-content-center">
+            <div class="collage-container">
+              <div class="img-box img-main">
+                <img src="./assets/images/lookbook/img-main.png" alt="Summer Look" class="img-fluid" />
               </div>
-            </div>
 
-            <div class="col-md-12 col-lg-6">
-              <div
-                class="hero-main-content lookbook-content lookbook-wrapper d-flex flex-column justify-content-center align-items-start p-0 ps-lg-4"
-              >
-                <h1 class="hero-title text-uppercase mb-3">
-                  Summer Women's <br />
-                  <span class="d-inline-flex align-items-center">
-                    <span
-                      class="title-underline"
-                      style="font-family: var(--secondary-font)"
-                      >Brand Jeans</span
-                    >
-                    <span
-                      class="badge discount-badge text-white rounded-pill ms-2"
-                      >-35%</span
-                    >
-                  </span>
-                </h1>
+              <div class="img-box img-center shadow-sm">
+                <img src="./assets/images/lookbook/img-front.png" alt="Fashion Dress" class="img-fluid" />
+              </div>
 
-                <p class="hero-brands text-muted mb-4">
-                  Pull&Bear, H&M, Zara, Bershka, New Yorker,<br />
-                  Reserved, Colin's, Asos
-                </p>
+              <div class="img-box img-top-small">
+                <img src="./assets/images/lookbook/img-top.png" alt="Girl with Dog" class="img-fluid" />
+              </div>
 
-                <button class="btn-shop">
-                  Shop now <i class="bi bi-arrow-right ms-2"></i>
-                </button>
+              <div class="img-box img-bottom-front shadow">
+                <img src="./assets/images/lookbook/img-center.png" alt="Floral Print" class="img-fluid" />
               </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- product section  -->
-      <section class="products-section mt-2">
-        <div class="container">
-          <div class="row">
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/l1.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Dress</h6>
-                  <h3 class="text-uppercase mb-0">Samsoe Samsoe</h3>
+          <div class="col-md-12 col-lg-6">
+            <div
+              class="hero-main-content lookbook-content lookbook-wrapper d-flex flex-column justify-content-center align-items-center p-0 ps-lg-4">
+              <h1 class="hero-title text-uppercase mb-3">
+                Summer Women's <br />
+                <span class="d-inline-flex align-items-center">
+                  <span class="text-decoration-underline" style="font-family: var(--secondary-font)">Look book</span>
+                  <span class="badge discount-badge text-white rounded-pill ms-2">-35%</span>
+                </span>
+              </h1>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-light-ligthgreen"></span>
-                      <span class="swatch bg-dark-blue"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">230$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/l2.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Dress</h6>
-                  <h3 class="text-uppercase mb-0">Miss Sixty</h3>
+              <p class="hero-brands text-muted mb-4">
+                Pull&Bear, H&M, Zara, Bershka, New Yorker,<br />
+                Reserved, Colin's, Asos
+              </p>
 
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-light-babypink"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/l3.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Leather sandals ITALIA</h6>
-                  <h3 class="text-uppercase mb-0">Mango</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-light-purple"></span>
-                      <span class="swatch bg-dark-blue"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/l4.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Blouse</h6>
-                  <h3 class="text-uppercase mb-0">Bardot</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-black"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- product dress section  -->
-      <section class="products-section mt-2 pt-5">
-        <div class="container mb-5">
-          <div class="row">
-            <div class="col-12 d-flex">
-              <h1 class="text-uppercase me-4">Dress</h1>
-              <button class="btn-shop btn-shop-transparent">
+              <button class="btn-shop">
                 Shop now <i class="bi bi-arrow-right ms-2"></i>
               </button>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="container">
+    <!-- product section  -->
+    <section class="products-section  mt-5">
+      <div class="container">
+
+        <div id="productCarousel" class="carousel slide" data-bs-ride="false">
+
+          <!-- products -->
+          <div class="carousel-inner">
+
+            <!-- slide 1 -->
+            <div class="carousel-item active">
+              <div class="row">
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l1.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Dress</h6>
+                      <h3 class="text-uppercase mb-0">Samsoe Samsoe</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-light-ligthgreen"></span>
+                          <span class="swatch bg-dark-blue"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>All</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-semibold text-dark ms-auto">
+                          <p class="text-end mb-0">230$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l2.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Dress</h6>
+                      <h3 class="text-uppercase mb-0">Miss Sixty</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-light-babypink"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>All</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-medium text-dark ms-auto">
+                          <p class="text-end mb-0">40$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l3.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Leather sandals ITALIA</h6>
+                      <h3 class="text-uppercase mb-0">Mango</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-light-purple"></span>
+                          <span class="swatch bg-dark-blue"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>All</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-medium text-dark ms-auto">
+                          <p class="text-end mb-0">40$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l4.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Blouse</h6>
+                      <h3 class="text-uppercase mb-0">Bardot</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-dark-black"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>s</li>
+                            <li>m</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-medium text-dark ms-auto">
+                          <p class="text-end mb-0">40$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- slide 2 -->
+            <div class="carousel-item">
+              <div class="row">
+
+                <!-- duplicate products -->
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l2.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Dress</h6>
+                      <h3 class="text-uppercase mb-0">Miss Sixty</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-light-babypink"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>All</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-medium text-dark ms-auto">
+                          <p class="text-end mb-0">40$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l4.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Blouse</h6>
+                      <h3 class="text-uppercase mb-0">Bardot</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-dark-black"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>s</li>
+                            <li>m</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-medium text-dark ms-auto">
+                          <p class="text-end mb-0">40$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l1.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Dress</h6>
+                      <h3 class="text-uppercase mb-0">Samsoe Samsoe</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-light-ligthgreen"></span>
+                          <span class="swatch bg-dark-blue"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>All</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-semibold text-dark ms-auto">
+                          <p class="text-end mb-0">230$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3">
+                  <div class="product-cardd">
+                    <div class="product-img">
+                      <img src="./assets/images/products/l3.png" alt="" class="w-100">
+                    </div>
+
+                    <div class="product-content mt-3">
+                      <h6 class="text-secondary">Leather sandals ITALIA</h6>
+                      <h3 class="text-uppercase mb-0">Mango</h3>
+
+                      <div class="product-sub d-flex align-items-center">
+                        <div class="color-swatches d-flex gap-1">
+                          <span class="swatch bg-light-purple"></span>
+                          <span class="swatch bg-dark-blue"></span>
+                        </div>
+
+                        <div class="size ms-3">
+                          <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                            <li>All</li>
+                          </ul>
+                        </div>
+
+                        <div class="price fs-4 fw-medium text-dark ms-auto">
+                          <p class="text-end mb-0">40$</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <!-- buttons -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon text-dark p-3"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon  p-3"></span>
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- product dress section  -->
+    <section class="products-section mt-2 pt-5">
+      <div class="container mb-5">
+        <div class="row">
+          <div class="col-12 d-flex">
+            <h1 class="text-uppercase me-4">Dress</h1>
+            <button class="btn-shop btn-shop-transparent">
+              Shop now <i class="bi bi-arrow-right ms-2"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/dress1.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Pants</h6>
+                <h3 class="text-uppercase mb-0">mango kids - steffy</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-navy"></span>
+                    <span class="swatch bg-light-grey"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/product2.svg" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Dress</h6>
+                <h3 class="text-uppercase mb-0">ovs - children's</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-black"></span>
+                    <span class="swatch bg-light-yellow"></span>
+                    <span class="swatch bg-light-pink"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/products/dress2.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Jacket</h6>
+                <h3 class="text-uppercase mb-0">Mango kids - francia8</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-cadet"></span>
+                    <span class="swatch bg-light-brown"></span>
+                    <span class="swatch bg-light-coffee"></span>
+                    <span class="swatch bg-light-saddlebrown"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>All</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="d-flex flex-column justify-content-between h-100 custom-banner-container">
+              <div class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white">
+                <h2 class="fw-medium text-dark mb-4 text-uppercase banner-title fs-2">
+                  Show All<br />kids<br />Clothes
+                </h2>
+                <a href="#" class="text-decoration-none fs-6 text-dark fw-medium small d-flex align-items-center gap-2">
+                  SHOP NOW
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+
+              <div class="banner-images-row d-flex gap-3">
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/dress3.png" alt="Womens Wear 1"
+                    class="w-100 img-fluid object-fit-cover" />
+                </div>
+                <div class="sub-img flex-fill">
+                  <img src="./assets/images/products/dress4.png" alt="Womens Wear 2"
+                    class="w-100 img-fluid object-fit-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- sport section  -->
+    <section class="sport-section mt-5">
+      <div class="container-fluid p-5">
+        <div class="sporty-bg-box">
           <div class="row">
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/dress1.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Pants</h6>
-                  <h3 class="text-uppercase mb-0">mango kids - steffy</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-navy"></span>
-                      <span class="swatch bg-light-grey"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/product2.svg"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Dress</h6>
-                  <h3 class="text-uppercase mb-0">ovs - children's</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-black"></span>
-                      <span class="swatch bg-light-yellow"></span>
-                      <span class="swatch bg-light-pink"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/products/dress2.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Jacket</h6>
-                  <h3 class="text-uppercase mb-0">Mango kids - francia8</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-cadet"></span>
-                      <span class="swatch bg-light-brown"></span>
-                      <span class="swatch bg-light-coffee"></span>
-                      <span class="swatch bg-light-saddlebrown"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div
-                class="d-flex flex-column justify-content-between h-100 custom-banner-container"
-              >
-                <div
-                  class="cta-banner-box d-flex flex-column justify-content-center border p-4 bg-white"
-                >
-                  <h2
-                    class="fw-normal text-dark mb-4 text-uppercase banner-title"
-                  >
-                    Show All<br />kids<br />Clothes
-                  </h2>
-                  <a
-                    href="#"
-                    class="text-decoration-none text-dark fw-bold small d-flex align-items-center gap-2"
-                  >
-                    SHOP NOW
-                    <i class="bi bi-arrow-right"></i>
-                  </a>
-                </div>
-
-                <div class="banner-images-row d-flex gap-3">
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/dress3.png"
-                      alt="Womens Wear 1"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
-                  </div>
-                  <div class="sub-img flex-fill">
-                    <img
-                      src="./assets/images/products/dress4.png"
-                      alt="Womens Wear 2"
-                      class="w-100 img-fluid object-fit-cover"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- sport section  -->
-      <section class="sport-section mt-5">
-        <div class="container p-5">
-          <div class="sporty-bg-box">
-            <div class="row">
-              <div class="col-5">
-                <div
-                  class="hero-main-content lookbook-content text-start p-0 pb-4 ps-lg-5"
-                >
-                  <h1 class="hero-title text-uppercase mb-3">
-                    Match
-                    <span
-                      class="title-underline fw-light"
-                      style="font-family: var(--secondary-font)"
-                      >Sporty</span
-                    ><br />
-                    <span class="d-inline-flex align-items-center">
-                      <span
-                        class="title-underline fw-light"
-                        style="font-family: var(--secondary-font)"
-                        >aesthetics</span
-                      >
-                      <span
-                        class="badge discount-badge text-white rounded-pill ms-2"
-                        >-35%</span
-                      >
-                    </span>
-                  </h1>
-
-                  <p class="hero-brands text-muted mb-4">
-                    Running shoes for a walk around the city or bicyclesto the
-                    office? Why not! Our stylists offer not to be afraidto mix
-                    sports things with everyday ones.
-                  </p>
-
-                  <button class="btn-shop">
-                    Shop now <i class="bi bi-arrow-right ms-2"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="col-5 p-0 h-100 text-end">
-                <div class="sporty-main-img-container d-flex">
-                  <img
-                    src="./assets/images/sport/sport1.png"
-                    alt="Sporty Aesthetics"
-                    class="sporty-main-img w-100"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="products-section mt-2 product-overlap-grid">
-        <div class="container">
-          <div class="row">
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/sport/sp1.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Shoes</h6>
-                  <h3 class="text-uppercase mb-0">Reebok - kinetica</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-navy"></span>
-                      <span class="swatch bg-light-grey"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/sport/sp2.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Shirt</h6>
-                  <h3 class="text-uppercase mb-0">Mango - brisha</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-black"></span>
-                      <span class="swatch bg-light-yellow"></span>
-                      <span class="swatch bg-light-pink"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">40$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/sport/sp3.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Shorts</h6>
-                  <h3 class="text-uppercase mb-0">mango - sporty</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-navy"></span>
-                      <span class="swatch bg-light-grey"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>xs</li>
-                        <li>s</li>
-                        <li>m</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">39$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-3">
-              <div class="product-cardd">
-                <div class="product-img">
-                  <img
-                    src="./assets/images/sport/sp4.png"
-                    alt=""
-                    class="w-100"
-                  />
-                </div>
-                <div class="product-content mt-3">
-                  <h6 class="text-secondary">Sports Bra</h6>
-                  <h3 class="text-uppercase mb-0">LaBellaMafia</h3>
-
-                  <div class="product-sub d-flex align-items-center">
-                    <div class="color-swatches d-flex gap-1">
-                      <span class="swatch bg-dark-cadet"></span>
-                      <span class="swatch bg-light-brown"></span>
-                      <span class="swatch bg-light-coffee"></span>
-                      <span class="swatch bg-light-saddlebrown"></span>
-                      <span class="swatch bg-light-olive"></span>
-                    </div>
-                    <div class="size ms-3">
-                      <ul
-                        class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold"
-                      >
-                        <li>All</li>
-                      </ul>
-                    </div>
-                    <div class="price fs-4 fw-semibold text-dark ms-auto">
-                      <p class="text-end mb-0">18$</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- post section  -->
-      <section>
-        <div class="pt-5 mt-5 bg-white">
-          <div class="container pb-4">
-            <div class="row">
-              <div class="col-9 text-end">
-                <h2
-                  class="display-6 text-uppercase fw-semibold mb-1 text-navy"
-                  style="margin-right: 120px"
-                >
-                  Recent
-                  <span
-                    class="text-decoration-underline fw-light"
-                    style="font-family: var(--secondary-font)"
-                    >Post &
+            <div class="col-5">
+              <div class="hero-main-content lookbook-content text-start p-0 pb-4 ps-lg-5">
+                <h1 class="hero-title text-uppercase mb-3">
+                  Match
+                  <span class="title-underline fw-light" style="font-family: var(--secondary-font)">Sporty</span><br />
+                  <span class="d-inline-flex align-items-center">
+                    <span class="title-underline fw-light" style="font-family: var(--secondary-font)">aesthetics</span>
+                    <span class="badge discount-badge text-white rounded-pill ms-2">-35%</span>
                   </span>
+                </h1>
+
+                <p class="hero-brands text-muted mb-4">
+                  Running shoes for a walk around the city or bicyclesto the
+                  office? Why not! Our stylists offer not to be afraidto mix
+                  sports things with everyday ones.
+                </p>
+
+                <button class="btn-shop">
+                  Shop now <i class="bi bi-arrow-right ms-2"></i>
+                </button>
+              </div>
+            </div>
+            <div class="col-lg-7 position-relative">
+              <div class="sporty-main-img-container">
+                <img src="./assets/images/sport/sport1.png" alt="Sporty Aesthetics" class="sporty-main-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="products-section mt-2 product-overlap-grid">
+      <div class="container">
+        <div class="row">
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/sport/sp1.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Shoes</h6>
+                <h3 class="text-uppercase mb-0">Reebok - kinetica</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-navy"></span>
+                    <span class="swatch bg-light-grey"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/sport/sp2.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Shirt</h6>
+                <h3 class="text-uppercase mb-0">Mango - brisha</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-black"></span>
+                    <span class="swatch bg-light-yellow"></span>
+                    <span class="swatch bg-light-pink"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-medium text-dark ms-auto">
+                    <p class="text-end mb-0">40$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/sport/sp3.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Shorts</h6>
+                <h3 class="text-uppercase mb-0">mango - sporty</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-navy"></span>
+                    <span class="swatch bg-light-grey"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>xs</li>
+                      <li>s</li>
+                      <li>m</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-semibold text-dark ms-auto">
+                    <p class="text-end mb-0">39$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="product-cardd">
+              <div class="product-img">
+                <img src="./assets/images/sport/sp4.png" alt="" class="w-100" />
+              </div>
+              <div class="product-content mt-3">
+                <h6 class="text-secondary">Sports Bra</h6>
+                <h3 class="text-uppercase mb-0">LaBellaMafia</h3>
+
+                <div class="product-sub d-flex align-items-center">
+                  <div class="color-swatches d-flex gap-1">
+                    <span class="swatch bg-dark-cadet"></span>
+                    <span class="swatch bg-light-brown"></span>
+                    <span class="swatch bg-light-coffee"></span>
+                    <span class="swatch bg-light-saddlebrown"></span>
+                    <span class="swatch bg-light-olive"></span>
+                  </div>
+                  <div class="size ms-3">
+                    <ul class="d-flex gap-2 list-unstyled mb-0 text-uppercase text-secondary small fw-semibold">
+                      <li>All</li>
+                    </ul>
+                  </div>
+                  <div class="price fs-4 fw-semibold text-dark ms-auto">
+                    <p class="text-end mb-0">18$</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- post section  -->
+    <section class="post-section">
+      <div class="pt-5 mt-5 bg-white">
+        <div class="container pb-4">
+          <div class="row">
+            <div class="col-10 text-end">
+              <h2 class="display-6 text-uppercase fw-semibold mb-1 text-navy" style="margin-right: 120px">
+                Recent
+                <span class="text-decoration-underline fw-light" style="font-family: var(--secondary-font)">Post &
+                </span>
+              </h2>
+
+              <div class="d-flex align-items-center justify-content-end gap-3">
+                <h2 class="display-6 fw-semibold text-uppercase mb-0 text-navy">
+                  <span class="text-decoration-underline fw-light"
+                    style="font-family: var(--secondary-font)">Review</span>
+                  On Our
                 </h2>
 
-                <div
-                  class="d-flex align-items-center justify-content-end gap-3"
-                >
-                  <h2
-                    class="display-6 fw-semibold text-uppercase mb-0 text-navy"
-                  >
-                    <span
-                      class="text-decoration-underline fw-light"
-                      style="font-family: var(--secondary-font)"
-                      >Review</span
-                    >
-                    On Our
-                  </h2>
-
-                  <span
-                    class="insta-box d-inline-flex align-items-center justify-content-center rounded-1"
-                  >
-                    <i class="bi bi-instagram" style="font-size: 35px"></i>
-                  </span>
-                </div>
+                <span class="insta-box d-inline-flex align-items-center justify-content-center rounded-1">
+                  <i class="bi bi-instagram" style="font-size: 20px"></i>
+                </span>
               </div>
             </div>
           </div>
         </div>
+      </div>
 
-        <div class="container pb-5 mb-5 my-4">
-          <div class="row row-cols-5 g-3">
-            <div class="col">
-              <div class="square-img-box">
-                <img
-                  src="./assets/images/post/post1.png"
-                  alt="Photo 1"
-                  class="img-fluid"
-                />
-              </div>
+      <div class="container pb-5 mb-5 my-4">
+        <div class="row row-cols-5 g-3">
+          <div class="col">
+            <div class="square-img-box">
+              <img src="./assets/images/post/post1.png" alt="Photo 1" class="img-fluid" />
             </div>
-            <div class="col">
-              <div class="square-img-box position-relative bg-transparent">
-                <div
-                  class="position-absolute top-0 start-0 w-50 h-50 overflow-hidden"
-                >
-                  <img
-                    src="./assets/images/post/post-2(1).png"
-                    alt="Top Left"
-                    class="w-100 h-100 object-fit-cover"
-                  />
-                </div>
+          </div>
+          <div class="col">
+            <div class="square-img-box position-relative bg-transparent">
+              <div class="position-absolute top-0 start-0 w-50 h-50 overflow-hidden">
+                <img src="./assets/images/post/post-2(1).png" alt="Top Left" class="w-100 h-100 object-fit-cover" />
+              </div>
 
-                <div
-                  class="position-absolute bottom-0 end-0 w-50 h-50 overflow-hidden"
-                >
-                  <img
-                    src="./assets/images/post/post-2(2).png"
-                    alt="Bottom Right"
-                    class="w-100 h-100 object-fit-cover"
-                  />
-                </div>
-              </div>
-            </div>
-            <div class="col">
-              <div class="square-img-box">
-                <img
-                  src="./assets/images/post/post3.png"
-                  alt="Photo 3"
-                  class="img-fluid"
-                />
-              </div>
-            </div>
-
-            <div class="col">
-              <div class="square-img-box">
-                <img
-                  src="./assets/images/post/post4.png"
-                  alt="Photo 4"
-                  class="img-fluid"
-                />
-              </div>
-            </div>
-
-            <div class="col">
-              <div class="square-img-box">
-                <img
-                  src="./assets/images/post/post5.png"
-                  alt="Photo 5"
-                  class="img-fluid"
-                />
+              <div class="position-absolute bottom-0 end-0 w-50 h-50 overflow-hidden">
+                <img src="./assets/images/post/post-2(2).png" alt="Bottom Right" class="w-100 h-100 object-fit-cover" />
               </div>
             </div>
           </div>
-        </div>
-      </section>
-    </main>
+          <div class="col">
+            <div class="square-img-box">
+              <img src="./assets/images/post/post3.png" alt="Photo 3" class="img-fluid" />
+            </div>
+          </div>
 
-    <footer>
+          <div class="col">
+            <div class="square-img-box">
+              <img src="./assets/images/post/post4.png" alt="Photo 4" class="img-fluid" />
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="square-img-box">
+              <img src="./assets/images/post/post5.png" alt="Photo 5" class="img-fluid" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrapper">
       <div class="footer-top">
         <div class="container">
           <div class="row align-items-center g-5">
@@ -1561,12 +1347,10 @@
                 BY SUBSCRIBING
               </h2>
 
-              <div
-                class="subscribe-form d-flex align-items-center justify-content-between gap-3"
-              >
+              <div class="subscribe-form d-flex align-items-center justify-content-between gap-3">
                 <input type="email" placeholder="YOUR E-MAIL" />
 
-                <button class="subscribe-btn">
+                <button class="subscribe-btn fw-medium">
                   <i class="bi bi-arrow-right"></i>
                   Subscribe
                 </button>
@@ -1579,17 +1363,15 @@
       <div class="footer-lower mt-5">
         <div class="container">
           <div class="row">
-            <div class="col-5">
+            <div class="col-6">
               <div class="footer-logo mb-4">
                 <img src="./assets/images/logo/besart.png" alt="" />
               </div>
               <div class="logo-content d-flex">
                 <div class="detail-1 text-muted me-3">
-                  <span
-                    >Book Virtual Appointment
+                  <span>Book Virtual Appointment
                     <br />
-                    800.691.0952</span
-                  >
+                    800.691.0952</span>
                 </div>
                 <div class="detail-2 text-muted">
                   <span>support@besart.shop</span>
@@ -1602,10 +1384,18 @@
                   <div class="footer-list">
                     <h6 class="text-muted">Help And Info</h6>
                     <ul class="list-unstyled text-uppercase">
-                      <a href=""><li>Returns And Complaints</li></a>
-                      <a href=""><li>Delivery & Payment</li></a>
-                      <a href=""><li>Faq</li></a>
-                      <a href=""><li>Contact</li></a>
+                      <a href="">
+                        <li>Returns And Complaints</li>
+                      </a>
+                      <a href="">
+                        <li>Delivery & Payment</li>
+                      </a>
+                      <a href="">
+                        <li>Faq</li>
+                      </a>
+                      <a href="">
+                        <li>Contact</li>
+                      </a>
                     </ul>
                   </div>
                 </div>
@@ -1613,9 +1403,15 @@
                   <div class="footer-list">
                     <h6 class="text-muted">Cooperation</h6>
                     <ul class="list-unstyled text-uppercase">
-                      <a href=""><li>Brand Files</li></a>
-                      <a href=""> <li>Media</li></a>
-                      <a href=""><li>About Besart</li></a>
+                      <a href="">
+                        <li>Brand Files</li>
+                      </a>
+                      <a href="">
+                        <li>Media</li>
+                      </a>
+                      <a href="">
+                        <li>About Besart</li>
+                      </a>
                     </ul>
                   </div>
                 </div>
@@ -1623,18 +1419,12 @@
                   <div class="footer-medias">
                     <h6 class="text-muted">Follow Us</h6>
                     <div class="icons">
-                      <a href=""
-                        ><span><i class="bi bi-instagram"></i></span
-                      ></a>
+                      <a href=""><span><i class="bi bi-instagram fs-4"></i></span></a>
                       <a href="">
-                        <span><i class="bi bi-facebook"></i></span
-                      ></a>
-                      <a href=""
-                        ><span><i class="bi bi-twitter"></i></span
-                      ></a>
+                        <span><i class="bi bi-facebook fs-4"></i></span></a>
+                      <a href=""><span><i class="bi bi-twitter fs-4"></i></span></a>
                       <a href="">
-                        <span><i class="bi bi-pinterest"></i></span
-                      ></a>
+                        <span><i class="bi bi-pinterest fs-4"></i></span></a>
                     </div>
                   </div>
                 </div>
@@ -1650,14 +1440,14 @@
 
           <div class="col-lg-6">
             <div class="d-flex align-items-center gap-4 flex-wrap">
-              <p class="mb-0">EN <i class="bi bi-chevron-down"></i></p>
+              <p class="mb-0 fw-medium" style="font-size: 18px;">EN <i class="bi bi-chevron-down"></i></p>
 
               <div class="d-flex align-items-center gap-4 flex-wrap">
-                <a href="#" class="text-decoration-none text-secondary small">
+                <a href="#" class="text-decoration-none text-secondary fs-6">
                   TERMS & CONDITIONS
                 </a>
 
-                <a href="#" class="text-decoration-none text-secondary small">
+                <a href="#" class="text-decoration-none text-secondary fs-6">
                   PRIVACY POLICY
                 </a>
               </div>
@@ -1665,15 +1455,52 @@
           </div>
 
           <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
-            <p class="text-secondary small mb-0">
+            <p class="text-secondary fs-6 mb-0">
               made with loove <br />
-              <span class="text-secondary"> SCOTTY LAUREN </span>
+              <span class="text-secondary fs-6"> SCOTTY LAUREN </span>
             </p>
           </div>
         </div>
       </div>
-    </footer>
+    </div>
+  </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
+
+  <div class="desktop-menu">
+
+    <span class="close-menu">
+      <i class="fa-solid fa-xmark"></i>
+    </span>
+
+    <a href="#">HOME</a>
+    <a href="#">SHOP</a>
+    <a href="#">MEN</a>
+    <a href="#">WOMEN</a>
+    <a href="#">LOOKBOOK</a>
+    <a href="#">CONTACT</a>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const menuBtn = document.querySelector(".menu-toggle");
+      const closeBtn = document.querySelector(".close-menu");
+      const desktopMenu = document.querySelector(".desktop-menu");
+
+      menuBtn.addEventListener("click", function () {
+        desktopMenu.classList.add("active");
+      });
+
+      closeBtn.addEventListener("click", function () {
+        desktopMenu.classList.remove("active");
+      });
+
+    });
+  </script>
+
+</body>
+
 </html>

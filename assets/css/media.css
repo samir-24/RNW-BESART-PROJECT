@@ -3,6 +3,50 @@ body {
     overflow-x: hidden;
 }
 
+@media (max-width: 1440px) {
+
+    .main-menu {
+        gap: 12px !important;
+        flex-wrap: wrap;
+    }
+
+    .main-menu a {
+        font-size: 16px;
+        margin: 0 6px;
+    }
+
+    .nav-genders a {
+        font-size: 16px;
+    }
+
+    .navbar-brand img,
+    .logo img {
+        max-width: 220px;
+    }
+
+    .nav-actions {
+        gap: 12px !important;
+    }
+
+    .settings-menu {
+        font-size: 11px;
+    }
+
+    header .container,
+    nav .container {
+        padding-inline: 20px;
+    }
+
+    .cart-icon-bg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .main-menu {
+        justify-content: center;
+    }
+}
+
 @media (min-width: 1025px) {
 
     .lookbook-section {
@@ -45,18 +89,19 @@ body {
     .sporty-bg-box {
         display: flex !important;
         flex-direction: column !important;
-        justify-content: center !important;
+        /* justify-content: center !important; */
         height: 100% !important;
-        min-height: 520px !important;
+        min-height: 802px !important;
     }
 
     .sporty-main-img-container img {
         width: 100% !important;
-        max-width: 500px !important;
+        max-width: 700px !important;
         object-fit: cover !important;
         margin: 0 auto !important;
     }
 }
+
 @media (max-width: 1024px) {
 
     .upper-nav .row {
@@ -110,7 +155,6 @@ body {
         max-width: 22% !important;
     }
 
-    /* Main Menu Scroll Fix */
     .main-menu {
         display: flex !important;
         flex-wrap: nowrap !important;
@@ -157,8 +201,7 @@ body {
         white-space: nowrap !important;
     }
 
-    .lookbook-section .row,
-    .sporty-aesthetics-section .row {
+    .lookbook-section .row {
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
@@ -167,9 +210,7 @@ body {
     }
 
     .lookbook-section .col-lg-4,
-    .lookbook-section .col-lg-8,
-    .sporty-aesthetics-section .col-lg-5,
-    .sporty-aesthetics-section .col-lg-7 {
+    .lookbook-section .col-lg-8 {
         width: 100% !important;
         max-width: 600px !important;
         text-align: center !important;
@@ -186,17 +227,7 @@ body {
         margin: 0 auto !important;
     }
 
-    .sporty-bg-box {
-        text-align: center !important;
-        align-items: center !important;
-        padding: 40px 20px !important;
-    }
 
-    .sporty-main-img-container img {
-        max-width: 100% !important;
-        height: auto !important;
-        margin: 0 auto !important;
-    }
 }
 
 @media (max-width:991px) {
@@ -283,7 +314,7 @@ body {
     }
 
     .lookbook-section .row {
-        row-gap: 60px;
+        row-gap: 90px !important;
     }
 
     .collage-container {
@@ -294,6 +325,7 @@ body {
     }
 
     .lookbook-content {
+        padding-top: 30px;
         text-align: center !important;
         padding-left: 0 !important;
         padding-bottom: 0 !important;
@@ -397,5 +429,78 @@ body {
 
     .product-content h3 {
         font-size: 15px !important;
+    }
+}
+
+@media (max-width:1024px) {
+
+    .sport-section .row {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .sport-section .col-5,
+    .sport-section .col-lg-7 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    .sporty-bg-box {
+        height: auto !important;
+        min-height: auto !important;
+        padding: 40px 20px !important;
+    }
+
+    .sporty-main-img-container {
+        justify-content: center !important;
+        margin-top: 30px !important;
+    }
+
+    .sporty-main-img {
+        width: 100% !important;
+        max-width: 450px !important;
+        height: auto !important;
+        display: block !important;
+    }
+
+    .sporty-main-img-container img {
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+    }
+
+    .product-overlap-grid {
+        margin-top: 30px !important;
+    }
+
+    .lookbook-content {
+        text-align: center !important;
+        align-items: center !important;
+        padding-left: 0 !important;
+
+
+    }
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* for mobile  */
+@media (max-width: 767px) {
+    .menu-toggle {
+        display: block !important;
+        cursor: pointer;
+    }
+
+    .main-menu {
+        display: none !important;
+    }
+
+    .main-menu.active {
+        display: flex !important;
+        flex-direction: column;
+        width: 100%;
     }
 }

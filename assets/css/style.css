@@ -19,19 +19,17 @@ body {
     overflow-x: hidden;
 }
 
+
 .topbar {
+    min-height: 50px;
     background-image: url('../images/topbar/Bg.png');
-    background-size: 130% 100%;
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
-    position: relative;
-    overflow: hidden;
-    width: 100%;
 }
 
 .topbar-content {
     font-size: 16px;
-    letter-spacing: 1px;
     z-index: 2;
     margin: 0 auto;
     padding: 8px 0;
@@ -52,7 +50,7 @@ body {
 .nav-genders a {
     text-decoration: none !important;
     color: #999999 !important;
-    font-size: 13px;
+    font-size: 18px;
     font-weight: 500;
     letter-spacing: 0.8px;
     transition: all 0.3s ease;
@@ -97,8 +95,8 @@ body {
 .main-menu a {
     text-decoration: none;
     color: #000000;
-    font-size: 12px;
-    font-weight: 600;
+    font-size: 18px;
+    font-weight: 500;
     letter-spacing: 0.5px;
     margin: 0 10px;
     transition: all 0.2 ease;
@@ -144,7 +142,7 @@ body {
 .hero-title {
     font-family: var(--primary-font), sans-serif;
     font-size: 52px;
-    font-weight: 700;
+    font-weight: 500;
     line-height: 1.2;
     color: #111;
     letter-spacing: 1px;
@@ -169,8 +167,9 @@ body {
 
 .discount-badge {
     background: var(--main-purple);
-    font-size: 16px;
+    font-size: 30px;
     padding: 8px 14px;
+    color: #9c9c9c;
     margin-left: 10px;
 }
 
@@ -180,7 +179,7 @@ body {
 }
 
 .hero-brands {
-    font-size: 15px;
+    font-size: 18px;
     line-height: 1.7;
 }
 
@@ -213,12 +212,11 @@ body {
     color: #fff;
     padding: 14px 30px;
     border-radius: 40px;
-    margin-top: 20px;
     transition: 0.3s ease;
 }
 
 .btn-shop:hover {
-    opacity: 0.9;
+    background-color: #906192 !important;
 }
 
 /* PRODUCT CARDS */
@@ -285,9 +283,9 @@ body {
 .btn-shop {
     background-color: var(--main-purple);
     color: #ffffff;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 1.5px;
+    font-size: 18px;
+    font-weight: 400;
+    /* letter-spacing: 1.5px; */
     text-transform: uppercase;
     border: none;
     border-radius: 50px;
@@ -301,6 +299,13 @@ body {
 .btn-shop-transparent {
     background-color: #fcf4fc !important;
     color: var(--main-purple) !important;
+    transition: all 0.3s ease !important;
+
+}
+
+.btn-shop-transparent:hover {
+    background-color: var(--main-purple) !important;
+    color: white !important;
 }
 
 .btn-shop:hover {
@@ -398,14 +403,13 @@ body {
 }
 
 /* left image */
-.footer-img {
-    height: 90%
+.footer-logo {
+    width: 100%;
 }
 
-.footer-img img {
-    width: 90%;
-    height: 120%;
-    /* object-fit: cover; */
+.footer-logo img {
+    height: 34px;
+    width: 157px;
 }
 
 /* discount button */
@@ -413,8 +417,9 @@ body {
     border: 1px solid #d8d8d8;
     background: transparent;
     padding: 8px 18px;
-    font-size: 14px;
+    font-size: 24px;
     margin-bottom: 25px;
+    font-weight: normal;
 }
 
 /* heading */
@@ -456,6 +461,10 @@ body {
     margin-bottom: 10px;
 }
 
+.footer-list ul li {
+    padding-bottom: 10px;
+}
+
 .footer-list ul a,
 .footer-medias i {
     text-decoration: none;
@@ -466,6 +475,19 @@ body {
     padding-right: 10px;
 }
 
+.footer-img {
+    width: 100%;
+    height: 100%;
+}
+
+.footer-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
 /* product section  */
 .product-content h6 {
     font-size: 18px;
@@ -473,7 +495,7 @@ body {
 
 .product-content h3 {
     letter-spacing: 0.5px;
-    font-size: 18px !important;
+    font-size: 24px !important;
 }
 
 .color-swatches .swatch {
@@ -550,6 +572,10 @@ body {
     padding-bottom: 50px !important;
 }
 
+.cta-banner-box a:hover {
+    color: #8e3636;
+}
+
 /* lookbook section  */
 .collage-container {
     position: relative;
@@ -615,10 +641,11 @@ body {
 
 
 .lookbook-section .discount-badge {
-    font-size: 14px;
+    font-size: 30px;
     padding: 5px 12px;
     background-color: var(--main-purple) !important;
     display: inline-block;
+    font-weight: 400;
 }
 
 /* sport section  */
@@ -633,8 +660,16 @@ body {
     padding: 70px 40px 70px 40px;
     background-color: var(--secondary-color) !important;
     border-radius: 4px;
-    height: 600px;
+    height: 972px !important;
     overflow: hidden;
+
+}
+
+.sporty-main-img-container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
 }
 
 .sporty-bg-box .row {
@@ -644,11 +679,11 @@ body {
 .product-overlap-grid {
     position: relative;
     z-index: 10;
-    margin-top: -170px !important;
+    margin-top: -300px !important;
 }
 
-.sporty-main-img-container img {
-    width: 600px !important;
+.sporty-main-img {
+    width: 1300px;
 }
 
 /*sport section  */
@@ -662,4 +697,105 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.insta-box {
+    height: 50px;
+    width: 45px;
+    background-color: var(--light-bg);
+}
+
+footer {
+    border: 1px solid #d6d4d4;
+    margin: 12px;
+    background: #fafafa;
+    border-radius: 4px;
+}
+
+footer .container {
+    padding-inline: 20px;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.product-cardd {
+    transition: 0.3s ease;
+}
+
+.product-cardd:hover {
+    transform: translateY(-8px);
+}
+
+/* Menu Icon */
+.menu-toggle {
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--primary-color);
+}
+
+/* Sidebar Menu */
+.desktop-menu {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 320px;
+    height: 100vh;
+    background-color: var(--secondary-color);
+    z-index: 99999;
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    transition: 0.4s ease;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.2);
+}
+
+.desktop-menu.active {
+    right: 0;
+}
+
+.desktop-menu a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.desktop-menu a:hover {
+    color: #d7d2ff;
+    transform: translateX(10px);
+}
+
+/* Close Button */
+.close-menu {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Dark Overlay */
+.desktop-menu::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.desktop-menu.active::before {
+    opacity: 1;
+    visibility: visible;
 }
